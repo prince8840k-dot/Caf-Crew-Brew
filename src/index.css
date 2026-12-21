@@ -1,24 +1,28 @@
 @import "tailwindcss";
 
 @theme {
-  --color-sunshine: #f7c12b;
-  --color-cream: #fff9ef;
-  --color-espresso: #1c1512;
-  --color-terracotta: #d95d24;
-  --color-terracotta-deep: #c44a14;
-  --color-latte: #fde7a3;
+  --color-emerald: #163226;
+  --color-ivory: #f7f1e5;
+  --color-warmwhite: #fffdf9;
+  --color-teak: #a8642a;
+  --color-teak-deep: #8b4f1c;
+  --color-gold: #c89648;
+  --color-bistro: #141414;
 
-  --font-display: "Syne", system-ui, -apple-system, sans-serif;
-  --font-editorial: "Fraunces", Georgia, serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Playfair Display", Georgia, serif;
+  --font-emblem: "Great Vibes", cursive;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #fff9ef;
-    color: #1c1512;
+    background-color: #f7f1e5;
+    color: #141414;
     font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
   }
 
   body {
@@ -26,37 +30,74 @@
   }
 
   :focus-visible {
-    outline: 2.5px solid #1c1512;
+    outline: 2.5px solid #c89648;
     outline-offset: 3px;
     border-radius: 6px;
   }
 }
 
-.font-display {
-  font-family: "Syne", system-ui, -apple-system, sans-serif;
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 .font-editorial {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-legato-script {
+  font-family: "Playfair Display", Georgia, serif;
   font-style: italic;
   font-weight: 700;
 }
 
-/* Smooth neo-pop tactile offset shadows */
-.shadow-ink-sm {
-  box-shadow: 3px 3px 0px #1c1512;
+.font-emblem-script {
+  font-family: "Great Vibes", cursive;
 }
 
-.shadow-ink-md {
-  box-shadow: 5px 5px 0px #1c1512;
+/* Classic bistro black-and-white checkerboard strip (12px tall) */
+.bistro-checkerboard {
+  height: 12px;
+  width: 100%;
+  background-image:
+    linear-gradient(45deg, #141414 25%, transparent 25%),
+    linear-gradient(-45deg, #141414 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #141414 75%),
+    linear-gradient(-45deg, transparent 75%, #141414 75%);
+  background-size: 12px 12px;
+  background-position: 0 0, 0 6px, 6px -6px, -6px 0;
+  background-color: #f7f1e5;
+  border-top: 1px solid #141414;
+  border-bottom: 1px solid #141414;
 }
 
-.shadow-ink-lg {
-  box-shadow: 8px 8px 0px #1c1512;
+/* Subtle backlit shoji-grid texture */
+.shoji-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(200, 150, 72, 0.16) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(200, 150, 72, 0.16) 1px, transparent 1px);
+  background-size: 56px 40px;
 }
 
-/* High-contrast ticker marquee (compositor-only transform) */
-@keyframes crew-marquee {
+/* Refined bistro shadows */
+.shadow-bistro-sm {
+  box-shadow: 0 6px 20px -8px rgba(20, 20, 20, 0.18);
+}
+
+.shadow-bistro-offset {
+  box-shadow: 8px 8px 0px #141414;
+}
+
+.shadow-bistro-gold {
+  box-shadow: 6px 6px 0px #c89648;
+}
+
+/* Bistro ticker marquee (compositor-only) */
+@keyframes legato-marquee {
   from {
     transform: translate3d(0, 0, 0);
   }
@@ -65,17 +106,17 @@
   }
 }
 
-.animate-crew-marquee {
+.animate-legato-marquee {
   display: flex;
   width: max-content;
-  animation: crew-marquee 30s linear infinite;
+  animation: legato-marquee 34s linear infinite;
 }
 
-.animate-crew-marquee:hover {
+.animate-legato-marquee:hover {
   animation-play-state: paused;
 }
 
-/* Subtle accordion expand transition */
+/* Accordion smooth expansion */
 .accordion-content {
   display: grid;
   grid-template-rows: 0fr;
@@ -90,33 +131,34 @@
   overflow: hidden;
 }
 
-/* Tactile button lift */
-.tactile-btn {
+/* Subtle tactile transitions */
+.bistro-btn {
   transition:
-    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
-    box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1),
-    background-color 160ms ease,
-    color 160ms ease;
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
 }
 
-.tactile-btn:hover {
-  transform: translate(-2px, -2px);
+.bistro-btn:hover {
+  transform: translateY(-2px);
 }
 
-.tactile-btn:active {
-  transform: translate(1px, 1px);
+.bistro-btn:active {
+  transform: translateY(0px);
 }
 
-/* Arched menu card gentle hover lift */
-.arched-card {
+.arched-bistro-card {
   transition:
-    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
-    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+    transform 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 240ms ease,
+    box-shadow 240ms ease;
 }
 
-.arched-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 8px 10px 0px #1c1512;
+.arched-bistro-card:hover {
+  transform: translateY(-5px);
+  border-color: #c89648;
+  box-shadow: 0 18px 34px -18px rgba(0, 0, 0, 0.45);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -124,18 +166,18 @@
     scroll-behavior: auto;
   }
 
-  .animate-crew-marquee {
+  .animate-legato-marquee {
     animation: none;
   }
 
-  .tactile-btn,
-  .arched-card,
+  .bistro-btn,
+  .arched-bistro-card,
   .accordion-content {
     transition: none;
   }
 
-  .tactile-btn:hover,
-  .arched-card:hover {
+  .bistro-btn:hover,
+  .arched-bistro-card:hover {
     transform: none;
   }
 }
