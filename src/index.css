@@ -1,26 +1,22 @@
 @import "tailwindcss";
 
 @theme {
-  --color-emerald: #163226;
-  --color-ivory: #f7f1e5;
-  --color-warmwhite: #fffdf9;
-  --color-teak: #a8642a;
-  --color-teak-deep: #8b4f1c;
-  --color-gold: #c89648;
-  --color-bistro: #141414;
+  --color-tomato: #c83226;
+  --color-mozzarella: #fff8ee;
+  --color-cheddar: #f2b134;
+  --color-charcoal: #1a1512;
+  --color-basil: #2b5b3b;
 
-  --font-serif: "Cormorant Garamond", Georgia, serif;
-  --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-script: "Playfair Display", Georgia, serif;
-  --font-emblem: "Great Vibes", cursive;
+  --font-display: "Syne", system-ui, -apple-system, sans-serif;
+  --font-editorial: "Fraunces", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #f7f1e5;
-    color: #141414;
+    background-color: #fff8ee;
+    color: #1a1512;
     font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
     overflow-x: clip;
   }
@@ -30,7 +26,7 @@
   }
 
   :focus-visible {
-    outline: 2.5px solid #c89648;
+    outline: 2.5px solid #c83226;
     outline-offset: 3px;
     border-radius: 6px;
   }
@@ -45,59 +41,51 @@
   scrollbar-width: none;
 }
 
-.font-editorial {
-  font-family: "Cormorant Garamond", Georgia, serif;
+.font-display {
+  font-family: "Syne", system-ui, -apple-system, sans-serif;
 }
 
-.font-legato-script {
-  font-family: "Playfair Display", Georgia, serif;
+.font-editorial {
+  font-family: "Fraunces", Georgia, serif;
   font-style: italic;
   font-weight: 700;
 }
 
-.font-emblem-script {
-  font-family: "Great Vibes", cursive;
-}
-
-/* Classic bistro black-and-white checkerboard strip (12px tall) */
-.bistro-checkerboard {
-  height: 12px;
+/* Classic #FFF8EE / #C83226 pizzeria checkered trim */
+.pizzeria-checkerboard {
+  height: 14px;
   width: 100%;
   background-image:
-    linear-gradient(45deg, #141414 25%, transparent 25%),
-    linear-gradient(-45deg, #141414 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, #141414 75%),
-    linear-gradient(-45deg, transparent 75%, #141414 75%);
-  background-size: 12px 12px;
-  background-position: 0 0, 0 6px, 6px -6px, -6px 0;
-  background-color: #f7f1e5;
-  border-top: 1px solid #141414;
-  border-bottom: 1px solid #141414;
+    linear-gradient(45deg, #c83226 25%, transparent 25%),
+    linear-gradient(-45deg, #c83226 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #c83226 75%),
+    linear-gradient(-45deg, transparent 75%, #c83226 75%);
+  background-size: 14px 14px;
+  background-position: 0 0, 0 7px, 7px -7px, -7px 0;
+  background-color: #fff8ee;
+  border-top: 1.5px solid #1a1512;
+  border-bottom: 1.5px solid #1a1512;
 }
 
-/* Subtle backlit shoji-grid texture */
-.shoji-grid-bg {
-  background-image:
-    linear-gradient(to right, rgba(200, 150, 72, 0.16) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(200, 150, 72, 0.16) 1px, transparent 1px);
-  background-size: 56px 40px;
+/* Neo-pop diner shadows */
+.shadow-oven-sm {
+  box-shadow: 3px 3px 0px #1a1512;
 }
 
-/* Refined bistro shadows */
-.shadow-bistro-sm {
-  box-shadow: 0 6px 20px -8px rgba(20, 20, 20, 0.18);
+.shadow-oven-md {
+  box-shadow: 5px 5px 0px #1a1512;
 }
 
-.shadow-bistro-offset {
-  box-shadow: 8px 8px 0px #141414;
+.shadow-oven-lg {
+  box-shadow: 8px 8px 0px #1a1512;
 }
 
-.shadow-bistro-gold {
-  box-shadow: 6px 6px 0px #c89648;
+.shadow-cheddar-lg {
+  box-shadow: 8px 8px 0px #f2b134;
 }
 
-/* Bistro ticker marquee (compositor-only) */
-@keyframes legato-marquee {
+/* High-contrast ticker marquee (compositor-only) */
+@keyframes lp-marquee {
   from {
     transform: translate3d(0, 0, 0);
   }
@@ -106,17 +94,17 @@
   }
 }
 
-.animate-legato-marquee {
+.animate-lp-marquee {
   display: flex;
   width: max-content;
-  animation: legato-marquee 34s linear infinite;
+  animation: lp-marquee 32s linear infinite;
 }
 
-.animate-legato-marquee:hover {
+.animate-lp-marquee:hover {
   animation-play-state: paused;
 }
 
-/* Accordion smooth expansion */
+/* Smooth accordion expansion */
 .accordion-content {
   display: grid;
   grid-template-rows: 0fr;
@@ -131,34 +119,33 @@
   overflow: hidden;
 }
 
-/* Subtle tactile transitions */
-.bistro-btn {
+/* Tactile button lift */
+.tactile-btn {
   transition:
-    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
-    background-color 180ms ease,
-    border-color 180ms ease,
-    color 180ms ease;
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 160ms ease,
+    color 160ms ease;
 }
 
-.bistro-btn:hover {
-  transform: translateY(-2px);
+.tactile-btn:hover {
+  transform: translate(-2px, -2px);
 }
 
-.bistro-btn:active {
-  transform: translateY(0px);
+.tactile-btn:active {
+  transform: translate(1px, 1px);
 }
 
-.arched-bistro-card {
+/* Arched menu card gentle hover lift & subtle tilt */
+.arched-pizza-card {
   transition:
-    transform 240ms cubic-bezier(0.16, 1, 0.3, 1),
-    border-color 240ms ease,
-    box-shadow 240ms ease;
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.arched-bistro-card:hover {
-  transform: translateY(-5px);
-  border-color: #c89648;
-  box-shadow: 0 18px 34px -18px rgba(0, 0, 0, 0.45);
+.arched-pizza-card:hover {
+  transform: translateY(-6px) rotate(-0.5deg);
+  box-shadow: 8px 10px 0px #1a1512;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -166,18 +153,18 @@
     scroll-behavior: auto;
   }
 
-  .animate-legato-marquee {
+  .animate-lp-marquee {
     animation: none;
   }
 
-  .bistro-btn,
-  .arched-bistro-card,
+  .tactile-btn,
+  .arched-pizza-card,
   .accordion-content {
     transition: none;
   }
 
-  .bistro-btn:hover,
-  .arched-bistro-card:hover {
+  .tactile-btn:hover,
+  .arched-pizza-card:hover {
     transform: none;
   }
 }
