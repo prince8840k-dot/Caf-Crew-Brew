@@ -312,7 +312,7 @@ export default function App() {
               >
                 <span className="w-1 h-1 rounded-full bg-[#F2B134]" />
               </span>
-              <span className="font-display font-extrabold text-[16px] sm:text-lg tracking-tight text-[#1A1512]">
+              <span className="font-display font-normal text-[17px] sm:text-xl tracking-normal text-[#1A1512]">
                 {SITE_CONFIG.cafeName}
               </span>
             </a>
@@ -392,7 +392,7 @@ export default function App() {
         >
           <div className="flex items-center justify-between">
             <div>
-              <p className="font-display font-extrabold text-2xl text-[#FFF8EE]">
+              <p className="font-display font-normal text-2xl tracking-normal text-[#FFF8EE]">
                 {SITE_CONFIG.cafeName}
               </p>
               <p className="text-xs font-semibold text-[#F2B134]">
@@ -415,7 +415,7 @@ export default function App() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="font-display font-extrabold text-3xl text-[#FFF8EE] py-2.5 border-b-2 border-[#FFF8EE]/25 flex items-center justify-between"
+                className="font-display font-normal text-3xl leading-[1.2] tracking-normal text-[#FFF8EE] py-2.5 border-b-2 border-[#FFF8EE]/25 flex items-center justify-between"
               >
                 <span>{link.label}</span>
                 <ArrowUpRight className="w-6 h-6 text-[#F2B134]" aria-hidden="true" />
@@ -476,14 +476,14 @@ export default function App() {
                 </div>
 
                 {/* Massive Headline */}
-                <h1 className="font-display font-extrabold text-[clamp(2.25rem,4.3vw,4.05rem)] leading-[1.03] tracking-tight text-[#1A1512] [text-wrap:balance]">
+                <h1 className="font-display font-normal text-[clamp(2.2rem,4.6vw,3.9rem)] leading-[1.12] tracking-[0.005em] text-[#1A1512] [text-wrap:balance]">
                   FRESH.{' '}
                   <span className="relative inline-block whitespace-nowrap">
                     <span
                       aria-hidden="true"
-                      className="absolute -inset-x-1.5 bottom-1 h-[42%] bg-[#F2B134] -rotate-1 rounded-md -z-0"
+                      className="absolute -inset-x-1.5 bottom-0.5 h-[38%] bg-[#F2B134] -rotate-1 rounded-md -z-0"
                     />
-                    <span className="relative z-10 font-editorial italic font-bold text-[1.06em] text-[#1A1512] pr-1">
+                    <span className="relative z-10 font-editorial italic font-bold text-[1.08em] leading-none text-[#1A1512] pr-1">
                       Crispy.
                     </span>
                   </span>
@@ -598,7 +598,7 @@ export default function App() {
               (item, idx) => (
                 <span
                   key={`${item}-${idx}`}
-                  className="inline-flex items-center gap-6 px-6 font-display font-extrabold text-sm sm:text-base tracking-wider whitespace-nowrap"
+                  className="inline-flex items-center gap-6 px-6 font-sans font-extrabold text-xs sm:text-sm tracking-[0.08em] whitespace-nowrap"
                 >
                   <span>{item}</span>
                   <span aria-hidden="true" className="text-[#C83226]">
@@ -622,7 +622,7 @@ export default function App() {
               </p>
 
               <div className="relative flex flex-wrap items-end gap-4 mb-8">
-                <h2 className="font-display font-extrabold text-[clamp(2rem,3.6vw,3.15rem)] leading-[1.06] tracking-tight text-[#1A1512] max-w-lg [text-wrap:balance]">
+                <h2 className="font-display font-normal text-[clamp(1.85rem,3.6vw,3.05rem)] leading-[1.15] tracking-normal text-[#1A1512] max-w-lg [text-wrap:balance]">
                   Fresh dough,{' '}
                   <span className="font-editorial italic font-bold text-[#C83226]">
                     honest prices
@@ -648,7 +648,7 @@ export default function App() {
                         aria-expanded={isOpen}
                         className="w-full min-h-[60px] px-6 py-4 flex items-center justify-between gap-4 text-left"
                       >
-                        <span className="font-display font-extrabold text-sm sm:text-base tracking-wide text-[#1A1512]">
+                        <span className="font-sans font-extrabold text-sm sm:text-[15px] tracking-[0.02em] leading-snug text-[#1A1512]">
                           {pillar.title}
                         </span>
                         <span
@@ -691,7 +691,7 @@ export default function App() {
                 </div>
 
                 {/* Basil-Green Stamp Badge */}
-                <div className="absolute -bottom-4 right-2 sm:-right-4 px-4 sm:px-5 py-2.5 sm:py-3 rounded-full bg-[#2B5B3B] text-[#FFF8EE] border-2 border-[#1A1512] shadow-oven-sm rotate-2 font-display font-extrabold text-xs sm:text-sm whitespace-nowrap">
+                <div className="absolute -bottom-4 right-2 sm:-right-4 px-4 sm:px-5 py-2.5 sm:py-3 rounded-full bg-[#2B5B3B] text-[#FFF8EE] border-2 border-[#1A1512] shadow-oven-sm rotate-2 font-sans font-extrabold text-xs sm:text-sm tracking-[0.01em] whitespace-nowrap">
                   Daily 10 AM – 11 PM · Molar Band
                 </div>
               </div>
@@ -709,7 +709,7 @@ export default function App() {
               <p className="text-xs sm:text-sm font-bold tracking-wider uppercase text-[#1A1512] mb-2">
                 Hot From The Oven
               </p>
-              <h2 className="font-display font-extrabold text-[clamp(2rem,4vw,3.45rem)] leading-[1.04] tracking-tight text-[#1A1512] [text-wrap:balance]">
+              <h2 className="font-display font-normal text-[clamp(1.85rem,3.8vw,3.2rem)] leading-[1.14] tracking-normal text-[#1A1512] [text-wrap:balance]">
                 PIZZA. BURGERS. SMALL PLATES. COFFEE.
               </h2>
             </div>
@@ -898,7 +898,7 @@ export default function App() {
               <span className="inline-block px-4 py-1.5 rounded-full bg-[#F2B134] text-[#1A1512] border-2 border-[#1A1512] text-xs font-extrabold tracking-wider uppercase mb-4">
                 Order Or Book A Table
               </span>
-              <h2 className="font-display font-extrabold text-[clamp(2rem,3.8vw,3.25rem)] leading-[1.06] text-[#FFF8EE] [text-wrap:balance]">
+              <h2 className="font-display font-normal text-[clamp(1.9rem,3.8vw,3.15rem)] leading-[1.14] tracking-normal text-[#FFF8EE] [text-wrap:balance]">
                 Zero app markups. Straight to our counter.
               </h2>
             </div>
@@ -911,10 +911,10 @@ export default function App() {
 
               <div className="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-7 lg:gap-8">
                 <div className="rounded-3xl bg-[#FFF8EE] border-2 border-[#1A1512] shadow-oven-lg p-6 sm:p-7 rotate-0 md:-rotate-1 md:hover:rotate-0 transition-transform duration-200">
-                  <div className="w-12 h-12 rounded-full bg-[#F2B134] border-2 border-[#1A1512] flex items-center justify-center font-display font-extrabold text-xl text-[#1A1512] mb-5 tabular-nums">
+                  <div className="w-12 h-12 rounded-full bg-[#F2B134] border-2 border-[#1A1512] flex items-center justify-center font-display font-normal text-xl text-[#1A1512] mb-5 tabular-nums">
                     1
                   </div>
-                  <h3 className="font-display font-extrabold text-lg sm:text-xl text-[#1A1512] leading-snug">
+                  <h3 className="font-sans font-extrabold text-lg sm:text-xl text-[#1A1512] leading-snug">
                     Pick Your Craving
                   </h3>
                   <p className="mt-3 text-sm sm:text-[15px] leading-relaxed font-medium text-[#1A1512]">
@@ -923,10 +923,10 @@ export default function App() {
                 </div>
 
                 <div className="rounded-3xl bg-[#F2B134] border-2 border-[#1A1512] shadow-oven-lg p-6 sm:p-7 rotate-0 md:rotate-1 md:hover:rotate-0 transition-transform duration-200 md:translate-y-3">
-                  <div className="w-12 h-12 rounded-full bg-[#1A1512] border-2 border-[#1A1512] flex items-center justify-center font-display font-extrabold text-xl text-[#FFF8EE] mb-5 tabular-nums">
+                  <div className="w-12 h-12 rounded-full bg-[#1A1512] border-2 border-[#1A1512] flex items-center justify-center font-display font-normal text-xl text-[#FFF8EE] mb-5 tabular-nums">
                     2
                   </div>
-                  <h3 className="font-display font-extrabold text-lg sm:text-xl text-[#1A1512] leading-snug">
+                  <h3 className="font-sans font-extrabold text-lg sm:text-xl text-[#1A1512] leading-snug">
                     Choose How You Want It
                   </h3>
                   <p className="mt-3 text-sm sm:text-[15px] leading-relaxed font-medium text-[#1A1512]">
@@ -936,10 +936,10 @@ export default function App() {
                 </div>
 
                 <div className="rounded-3xl bg-[#FFF8EE] border-2 border-[#1A1512] shadow-oven-lg p-6 sm:p-7 rotate-0 md:-rotate-1 md:hover:rotate-0 transition-transform duration-200">
-                  <div className="w-12 h-12 rounded-full bg-[#2B5B3B] border-2 border-[#1A1512] flex items-center justify-center font-display font-extrabold text-xl text-[#FFF8EE] mb-5 tabular-nums">
+                  <div className="w-12 h-12 rounded-full bg-[#2B5B3B] border-2 border-[#1A1512] flex items-center justify-center font-display font-normal text-xl text-[#FFF8EE] mb-5 tabular-nums">
                     3
                   </div>
-                  <h3 className="font-display font-extrabold text-lg sm:text-xl text-[#1A1512] leading-snug">
+                  <h3 className="font-sans font-extrabold text-lg sm:text-xl text-[#1A1512] leading-snug">
                     Send Directly on WhatsApp
                   </h3>
                   <p className="mt-3 text-sm sm:text-[15px] leading-relaxed font-medium text-[#1A1512]">
@@ -956,7 +956,7 @@ export default function App() {
               className="mt-14 max-w-4xl mx-auto rounded-[2rem] bg-[#FFF8EE] border-[2.5px] border-[#1A1512] shadow-oven-lg p-5 sm:p-7"
             >
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-                <h3 className="font-display font-extrabold text-lg sm:text-xl text-[#1A1512] flex items-center gap-2">
+                <h3 className="font-sans font-extrabold text-lg sm:text-xl text-[#1A1512] flex items-center gap-2">
                   <Send className="w-5 h-5 text-[#2B5B3B] shrink-0" aria-hidden="true" />
                   <span>Quick WhatsApp Order / Table Booking</span>
                 </h3>
@@ -1055,7 +1055,7 @@ export default function App() {
               <p className="text-xs sm:text-sm font-bold tracking-wider uppercase text-[#C83226] mb-2">
                 What Locals Are Saying
               </p>
-              <h2 className="font-display font-extrabold text-[clamp(2rem,3.6vw,3.15rem)] leading-[1.06] text-[#1A1512] [text-wrap:balance]">
+              <h2 className="font-display font-normal text-[clamp(1.85rem,3.6vw,3.05rem)] leading-[1.15] tracking-normal text-[#1A1512] [text-wrap:balance]">
                 Fresh bakes &amp; loyal regulars across Molar Band.
               </h2>
             </div>
@@ -1063,7 +1063,7 @@ export default function App() {
             {/* Bold Oversized Stat Row */}
             <div className="grid grid-cols-1 sm:grid-cols-3 divide-y-2 sm:divide-y-0 sm:divide-x-2 divide-[#1A1512]/20 border-y-2 border-[#1A1512] mb-12 sm:mb-14 text-center">
               <div className="py-5 sm:py-7 px-3">
-                <p className="font-display font-extrabold text-[clamp(2.1rem,3.8vw,3.2rem)] leading-none text-[#1A1512] tabular-nums whitespace-nowrap">
+                <p className="font-display font-normal text-[clamp(2rem,3.8vw,3.1rem)] leading-[1.08] text-[#1A1512] tabular-nums whitespace-nowrap">
                   90+
                 </p>
                 <p className="mt-2.5 text-xs sm:text-sm font-bold text-[#C83226]">
@@ -1071,7 +1071,7 @@ export default function App() {
                 </p>
               </div>
               <div className="py-5 sm:py-7 px-3">
-                <p className="font-display font-extrabold text-[clamp(1.75rem,3vw,2.75rem)] leading-none text-[#1A1512] tabular-nums whitespace-nowrap">
+                <p className="font-display font-normal text-[clamp(1.7rem,3vw,2.65rem)] leading-[1.08] text-[#1A1512] tabular-nums whitespace-nowrap">
                   10 AM–11 PM
                 </p>
                 <p className="mt-2.5 text-xs sm:text-sm font-bold text-[#C83226]">
@@ -1079,7 +1079,7 @@ export default function App() {
                 </p>
               </div>
               <div className="py-5 sm:py-7 px-3">
-                <p className="font-display font-extrabold text-[clamp(2.1rem,3.8vw,3.2rem)] leading-none text-[#1A1512] tabular-nums whitespace-nowrap">
+                <p className="font-display font-normal text-[clamp(2rem,3.8vw,3.1rem)] leading-[1.08] text-[#1A1512] tabular-nums whitespace-nowrap">
                   6 Modes
                 </p>
                 <p className="mt-2.5 text-xs sm:text-sm font-bold text-[#C83226]">
@@ -1116,7 +1116,7 @@ export default function App() {
                   </div>
 
                   <figcaption className="mt-6 pt-4 border-t border-[#1A1512]/15">
-                    <p className="font-display font-bold text-sm text-[#1A1512]">
+                    <p className="font-sans font-extrabold text-sm text-[#1A1512]">
                       {review.label}
                     </p>
                     <p className="text-xs font-semibold text-[#C83226] mt-0.5">
@@ -1149,7 +1149,7 @@ export default function App() {
               <p className="text-xs sm:text-sm font-bold tracking-wider uppercase text-[#F2B134] mb-2">
                 Grab A Slice Today
               </p>
-              <h2 className="font-display font-extrabold text-[clamp(2.15rem,4vw,3.55rem)] leading-[1.03] tracking-tight text-[#FFF8EE]">
+              <h2 className="font-display font-normal text-[clamp(2.05rem,4vw,3.35rem)] leading-[1.12] tracking-normal text-[#FFF8EE]">
                 SEE YOU ON
                 <br />
                 <span className="font-editorial italic font-bold text-[#F2B134]">

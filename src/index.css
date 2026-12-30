@@ -7,7 +7,7 @@
   --color-charcoal: #1a1512;
   --color-basil: #2b5b3b;
 
-  --font-display: "Syne", system-ui, -apple-system, sans-serif;
+  --font-display: "Archivo Black", system-ui, -apple-system, sans-serif;
   --font-editorial: "Fraunces", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 }
@@ -42,13 +42,17 @@
 }
 
 .font-display {
-  font-family: "Syne", system-ui, -apple-system, sans-serif;
+  font-family: "Archivo Black", system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: -0.01em;
 }
 
 .font-editorial {
   font-family: "Fraunces", Georgia, serif;
   font-style: italic;
   font-weight: 700;
+  font-synthesis: none;
 }
 
 /* Classic #FFF8EE / #C83226 pizzeria checkered trim */
